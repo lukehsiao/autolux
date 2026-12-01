@@ -31,7 +31,7 @@ tracing-subscriber = { version = "0.3.23", features = ["env-filter", "fmt"] }
 zbus = { version = "6.1.0", default-features = false, features = ["default-rt", "proxy"] }
 
 [dev-dependencies]
-hegeltest = "0.50.4"
+hegeltest = "0.54.1"
 tempfile = "3.27.0"
 
 [package.metadata.binstall]
